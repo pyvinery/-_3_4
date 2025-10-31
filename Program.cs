@@ -1,4 +1,4 @@
-﻿using System;
+﻿/*using System;
 using MyLib;  // подключаем нашу библиотеку
 
 class Program
@@ -23,4 +23,4 @@ class Program
         bool parity = mylib.Parity(4);
         Console.WriteLine("Число 4 чётное? " + parity);
     }
-}
+}*/
