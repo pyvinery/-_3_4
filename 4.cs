@@ -1,4 +1,4 @@
-try
+/*try
 {
     Console.WriteLine("Введите число");
     int x = int.Parse(Console.ReadLine());
@@ -10,4 +10,4 @@ catch
 finally
 {
     Console.WriteLine("Финальный блок");
-}
+}*/
